@@ -9,10 +9,9 @@
 * 🏛️ **Instituição:** Instituto Superior Politécnico de Tecnologias e Ciências (ISPTEC)
 * 📚 **Disciplina:** Estrutura de Dados I
 * 💻 **Curso / Turma:** Engenharia Informática (`EINF3_T1`)
-* 🗓️ **Semestre:** 2022/1
-* 📅 **Data:** 23/12/2021
+* 🗓️ **Semestre:** 2025
 * 👩‍🏫 **Docente:** Sílvia António
-* 👨‍🎓 **Estudante:** António Ntola (Matrícula: `20200446`)
+* 👨‍🎓 **Estudante:** Esdras Domingos (Matrícula: `20252666`)
 
 ---
 
